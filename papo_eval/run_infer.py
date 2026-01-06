@@ -89,7 +89,6 @@ def vllm_infer(
             max_samples=max_samples,
             preprocessing_num_workers=16,
             default_system=default_system,
-            enable_thinking=enable_thinking,
             vllm_config=vllm_config,
             temperature=temperature,
             top_p=top_p,
